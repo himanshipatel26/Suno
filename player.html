@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SUNO - Premium Music Player</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="player.css">
+  <link rel="stylesheet" href="styles.css">
+  <!-- <link rel="stylesheet" href="player2.css"> -->
+</head>
+
+<body>
+  <!-- Header Navigation -->
+ <header class="suno-header">
+        <div class="suno-header-content">
+            <div class="suno-logo-section">
+                <img style="height: 60px; width: 60px;" src="https://tse2.mm.bing.net/th/id/OIP.mlc4vHOrEV9YEbhgADfJUwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <span class="suno-logo-text">SUNO</span>
+            </div>
+            <nav class="suno-nav-menu">
+                <a href="./index.html" class="suno-nav-link ">Home</a>
+                <a href="./search.html" class="suno-nav-link">Search</a>
+                <a href="./playlist.html" class="suno-nav-link">Playlists</a>
+            </nav>
+            <div class="suno-header-actions">
+                <button class="suno-btn-search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="suno-btn-profile">
+                    <i class="fas fa-user-circle"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+  <!-- Main Content -->
+  <main class="player-main">
+    <!-- Hero Section with Now Playing -->
+    <section class="player-hero">
+      <div class="player-container">
+        <h1 class="player-hero-title">Now Playing</h1>
+        <p class="player-hero-subtitle">Enjoy your favorite music with premium quality</p>
+      </div>
+    </section>
+
+    <!-- Primary Player Section -->
+    <section class="player-section player-now-playing-section">
+      <div class="player-container">
+        <div class="player-card-wrapper">
+          <!-- Album Artwork -->
+          <div class="player-artwork-container">
+            <div class="player-artwork">
+              <img id="currentArtwork"
+                src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400&h=400&fit=crop"
+                alt="Album artwork" class="player-artwork-image">
+            </div>
+            <div class="player-visualizer">
+              <div class="player-bar"></div>
+              <div class="player-bar"></div>
+              <div class="player-bar"></div>
+              <div class="player-bar"></div>
+              <div class="player-bar"></div>
+            </div>
+          </div>
+
+          <!-- Track Information -->
+          <div class="player-info-section">
+            <div class="player-track-info">
+              <h2 id="currentTrackTitle" class="player-track-title">Melody Dreams</h2>
+              <p id="currentArtistName" class="player-track-artist">The Echo Band</p>
+              <p id="currentTrackDesc" class="player-track-description">A soothing and inspiring instrumental track
+                perfect for relaxation and focus</p>
+            </div>
+
+            <!-- Progress Bar Section -->
+            <div class="player-progress-section">
+              <div class="player-progress-bar">
+                <div id="progressFill" class="player-progress-fill"></div>
+              </div>
+
+              <span id="currentTime">0:00</span>
+              <span id="totalDuration" class="totalDuration"> </span>
+            </div>
+
+            <!-- Player Controls -->
+            <div class="player-controls">
+              <div class="player-control-group">
+                <button id="prevBtn" class="player-control-btn player-control-secondary" title="Previous">
+                  <i class="fas fa-step-backward"></i>
+                </button>
+                <button id="playBtn" class="player-control-btn player-play-btn" title="Play">
+                  <i class="fas fa-play"></i>
+                </button>
+                <button id="nextBtn" class="player-control-btn player-control-secondary" title="Next">
+                  <i class="fas fa-step-forward"></i>
+                </button>
+              </div>
+
+              <div class="player-volume-section">
+                <i class="fas fa-volume-down"></i>
+                <input type="range" id="volumeSlider" class="player-volume-slider" min="0" max="100" value="70"
+                  title="Volume">
+                <i class="fas fa-volume-up"></i>
+              </div>
+
+              <div class="player-feature-buttons">
+                <button id="likeBtn" class="player-feature-btn" title="Add to Favorites">
+                  <i class="far fa-heart"></i>
+                </button>
+                <button id="repeatBtn" class="player-feature-btn" title="Repeat">
+                  <i class="fas fa-redo"></i>
+                </button>
+                <button id="shuffleBtn" class="player-feature-btn" title="Shuffle">
+                  <i class="fas fa-random"></i>
+                </button>
+              </div>
+            </div>
+
+            <!-- Player Info Stats -->
+            <div class="player-stats">
+              <div class="player-stat">
+                <span class="player-stat-label">Plays</span>
+                <span id="playCount" class="player-stat-value">2.4M</span>
+              </div>
+              <div class="player-stat">
+                <span class="player-stat-label">Likes</span>
+                <span id="likeCount" class="player-stat-value">485K</span>
+              </div>
+              <div class="player-stat">
+                <span class="player-stat-label">Duration</span>
+                <span class="player-stat-value">3:45</span>
+              </div>
+              <div class="player-stat">
+                <span class="player-stat-label">Quality</span>
+                <span class="player-stat-value">320kbps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Queue Section -->
+    <section class="player-section player-queue-section">
+      <div class="player-container">
+        <div class="player-section-header">
+          <h3 class="player-section-title">
+            <i class="fas fa-list"></i> Queue
+          </h3>
+          <div class="player-queue-controls">
+            <button id="clearQueueBtn" class="player-queue-btn" title="Clear Queue">
+              <i class="fas fa-trash"></i> Clear
+            </button>
+            <button id="saveQueueBtn" class="player-queue-btn" title="Save Queue">
+              <i class="fas fa-save"></i> Save
+            </button>
+          </div>
+        </div>
+
+        <div id="queueList" class="player-queue-list">
+          <!-- Queue items will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Up Next Section -->
+    <section class="player-section player-upcoming-section">
+      <div class="player-container">
+        <h3 class="player-section-title">
+          <i class="fas fa-arrow-right"></i> Up Next
+        </h3>
+        <div id="upNextList" class="player-upcoming-list">
+          <!-- Up next items will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Recently Played Section -->
+    <section class="player-section player-history-section">
+      <div class="player-container">
+        <h3 class="player-section-title">
+          <i class="fas fa-history"></i> Recently Played
+        </h3>
+        <div id="historyList" class="player-history-list">
+          <!-- History items will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Recommendations Section -->
+    <section class="player-section player-recommendations-section">
+      <div class="player-container">
+        <h3 class="player-section-title">
+          <i class="fas fa-star"></i> Recommended For You
+        </h3>
+        <div id="recommendationsList" class="player-recommendations-grid">
+          <!-- Recommendations will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Artists Section -->
+    <section class="player-section player-artists-section">
+      <div class="player-container">
+        <h3 class="player-section-title">
+          <i class="fas fa-users"></i> Related Artists
+        </h3>
+        <div id="artistsList" class="player-artists-grid">
+          <!-- Artists will be dynamically added here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sidebar with Similar Tracks -->
+  <aside class="player-sidebar">
+    <div class="sidebar-section">
+      <h4 class="sidebar-title">Up Next</h4>
+      <div id="upNextSidebar" class="sidebar-list"></div>
+    </div>
+    <div class="sidebar-section">
+      <h4 class="sidebar-title">You Might Like</h4>
+      <div id="recommendedSidebar" class="sidebar-list"></div>
+    </div>
+  </aside>
+
+  <!-- Mini Player for Mobile -->
+  <div id="miniPlayer" class="player-mini-player">
+    <div class="player-mini-content">
+      <img id="miniArtwork" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=60&h=60&fit=crop"
+        alt="Mini album">
+      <div class="player-mini-info">
+        <p id="miniTitle" class="player-mini-title">Melody Dreams</p>
+        <p id="miniArtist" class="player-mini-artist">The Echo Band</p>
+      </div>
+      <button id="miniPlayBtn" class="player-mini-btn">
+        <i class="fas fa-play"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal for Track Details -->
+  <div id="trackModal" class="player-modal">
+    <div class="player-modal-content">
+      <button class="player-modal-close">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="player-modal-body">
+        <img id="modalArtwork" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=300&h=300&fit=crop"
+          alt="Album">
+        <h2 id="modalTitle" class="player-modal-title">Melody Dreams</h2>
+        <p id="modalArtist" class="player-modal-artist">The Echo Band</p>
+        <div class="player-modal-actions">
+          <button class="player-modal-btn player-modal-primary">
+            <i class="fas fa-heart"></i> Add to Favorites
+          </button>
+          <button class="player-modal-btn player-modal-secondary">
+            <i class="fas fa-share"></i> Share
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toastNotification" class="player-toast"></div>
+
+  <!-- Loading Spinner -->
+  <div id="loadingSpinner" class="player-spinner">
+    <div class="player-spinner-circle"></div>
+  </div>
+
+  <audio id="audio"></audio>
+
+    <footer class="suno-footer">
+        <div class="suno-container">
+            <div class="suno-footer-content">
+                <div class="suno-footer-section">
+                    <h4 class="suno-footer-title">SUNO</h4>
+                    <p class="suno-footer-desc">By Himanshi Patel</p>
+                    <div class="suno-social-links">
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Product</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#discover">Discover</a></li>
+                        <li><a href="#playlist">Playlists</a></li>
+                        <li><a href="#">Premium</a></li>
+                    </ul>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Company</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Legal</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="suno-footer-bottom">
+                <p>&copy; 2026 SUNO Music. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+  <script src="player.js"></script>
+  
+</body>
+
+</html>

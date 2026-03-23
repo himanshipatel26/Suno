@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUNO - Premium Music Streaming</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="suno-header">
+        <div class="suno-header-content">
+            <div class="suno-logo-section">
+                <img style="height: 60px; width: 60px;" src="https://tse2.mm.bing.net/th/id/OIP.mlc4vHOrEV9YEbhgADfJUwHaHa?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <span class="suno-logo-text">SUNO</span>
+            </div>
+            <nav class="suno-nav-menu">
+                <a href="./index.html" class="suno-nav-link suno-active">Home</a>
+                <a href="./search.html" class="suno-nav-link">Search</a>
+                <a href="./playlist.html" class="suno-nav-link">Playlists</a>
+            </nav>
+            <div class="suno-header-actions">
+                <button class="suno-btn-search">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button class="suno-btn-profile">
+                    <i class="fas fa-user-circle"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="suno-hero">
+        <div class="suno-hero-content">
+            <div class="suno-hero-text">
+                <h1 class="suno-hero-title">Your Music, Your Moment</h1>
+                <p class="suno-hero-subtitle">Stream premium music seamlessly, even without internet. Smart mood-based recommendations tailored just for you.</p>
+                <div class="suno-hero-buttons">
+                    <button class="suno-btn suno-btn-primary">
+                        <i class="fas fa-play"></i> Start Listening
+                    </button>
+                    <button class="suno-btn suno-btn-secondary">
+                        <i class="fas fa-info-circle"></i> Learn More
+                    </button>
+                </div>
+                <div class="suno-hero-features">
+                    <div class="suno-hero-feature">
+                        <i class="fas fa-wifi-slash"></i>
+                        <span>Offline Ready</span>
+                    </div>
+                    <div class="suno-hero-feature">
+                        <i class="fas fa-brain"></i>
+                        <span>Mood Smart</span>
+                    </div>
+                    <div class="suno-hero-feature">
+                        <i class="fas fa-bolt"></i>
+                        <span>Zero Lag</span>
+                    </div>
+                </div>
+            </div>
+            <div class="suno-hero-visual">
+                <div class="suno-visualizer">
+                    <div class="suno-bar"></div>
+                    <div class="suno-bar"></div>
+                    <div class="suno-bar"></div>
+                    <div class="suno-bar"></div>
+                    <div class="suno-bar"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Currently Playing Section -->
+    <section id="now-playing" class="suno-now-playing">
+        <div class="suno-container">
+            <h2 class="suno-section-title">Now Playing</h2>
+            <div class="suno-player-card">
+                <div class="suno-player-artwork">
+                    <img src="https://images.template.net/106601/free-summer-playlist-cover-asr6l.png">
+                  </div>
+                <div class="suno-player-info">
+                    <h3 class="suno-track-title">Summer Vibes</h3>
+                    <p class="suno-track-artist">The Melody Makers</p>
+                    <div class="suno-progress-bar">
+                        <div class="suno-progress-fill"></div>
+                    </div>
+                    <div class="suno-time-display">
+                        <span class="suno-time-current">1:24</span>
+                        <span class="suno-time-total">3:45</span>
+                    </div>
+                    <div class="suno-player-controls">
+                        <button class="suno-player-btn">
+                            <i class="fas fa-step-backward"></i>
+                        </button>
+                        <button class="suno-player-btn suno-play-btn">
+                            <i class="fas fa-pause"></i>
+                        </button>
+                        <button class="suno-player-btn">
+                            <i class="fas fa-step-forward"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="suno-player-volume">
+                    <i class="fas fa-volume-up"></i>
+                    <input type="range" class="suno-volume-slider" min="0" max="100" value="70">
+                    <i class="fas fa-volume-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mood Selection Section -->
+    <section id="mood" class="suno-mood-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">How are you feeling?</h2>
+            <p class="suno-section-subtitle">Select your mood and let SUNO curate the perfect playlist for you</p>
+            <div class="suno-mood-grid">
+                <div class="suno-mood-card" data-mood="relaxed">
+                    <i class="fas fa-spa"></i>
+                    <h3>Relaxed</h3>
+                    <p>37 min playlist</p>
+                </div>
+                <div class="suno-mood-card" data-mood="energetic">
+                    <i class="fas fa-fire"></i>
+                    <h3>Energetic</h3>
+                    <p>45 min playlist</p>
+                </div>
+                <div class="suno-mood-card" data-mood="focus">
+                    <i class="fas fa-book"></i>
+                    <h3>Focus</h3>
+                    <p>60 min playlist</p>
+                </div>
+                <div class="suno-mood-card" data-mood="party">
+                    <i class="fas fa-music"></i>
+                    <h3>Party</h3>
+                    <p>50 min playlist</p>
+                </div>
+                <div class="suno-mood-card" data-mood="romantic">
+                    <i class="fas fa-heart"></i>
+                    <h3>Romantic</h3>
+                    <p>40 min playlist</p>
+                </div>
+                <div class="suno-mood-card" data-mood="melancholic">
+                    <i class="fas fa-cloud-rain"></i>
+                    <h3>Melancholic</h3>
+                    <p>55 min playlist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Playlists Section -->
+    <section id="discover" class="suno-playlists-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">Featured Playlists</h2>
+            <p class="suno-section-subtitle">Discover hand-curated playlists from our expert team</p>
+            <div class="suno-playlists-grid">
+                <div class="suno-playlist-card">
+                    <div class="suno-playlist-cover">
+                        <img src="https://i1.sndcdn.com/artworks-429eb9d2-ddcb-440d-95c0-d6b07450bf1a-0-t500x500.jpg" alt="Playlist Cover">
+                        <button class="suno-playlist-play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <h3 class="suno-playlist-title">Summer Hits 2024</h3>
+                    <p class="suno-playlist-desc">25 tracks • Created by SUNO Team</p>
+                    <div class="suno-playlist-stats">
+                        <span><i class="fas fa-play-circle"></i> 1.2M</span>
+                        <span><i class="fas fa-heart"></i> 45K</span>
+                    </div>
+                </div>
+
+                <div class="suno-playlist-card">
+                    <div class="suno-playlist-cover">
+                        <img src="https://images.openai.com/static-rsc-1/RaIFC5_ugljmU70BTj3zxFfpzunNbtK1BsQ56wfOH3nYucrc764ixsD2vRYwTpUq8RnDC-08LwPOfqO__R2-ORoJX3W8zvJXkJySoygQA0XnvmosLz5P2d1fBimqUbdClce3uDSG3ZDInKUG5SnDIg">
+                        <button class="suno-playlist-play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <h3 class="suno-playlist-title">Focus & Study</h3>
+                    <p class="suno-playlist-desc">32 tracks • Curated for concentration</p>
+                    <div class="suno-playlist-stats">
+                        <span><i class="fas fa-play-circle"></i> 892K</span>
+                        <span><i class="fas fa-heart"></i> 32K</span>
+                    </div>
+                </div>
+
+                <div class="suno-playlist-card">
+                    <div class="suno-playlist-cover">
+                        <img src="https://e1.pxfuel.com/desktop-wallpaper/605/679/desktop-wallpaper-true-brew-lofi-study-aesthetic-playlist-covers.jpg">
+                        <button class="suno-playlist-play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <h3 class="suno-playlist-title">Midnight Chill</h3>
+                    <p class="suno-playlist-desc">28 tracks • Perfect for late nights</p>
+                    <div class="suno-playlist-stats">
+                        <span><i class="fas fa-play-circle"></i> 756K</span>
+                        <span><i class="fas fa-heart"></i> 28K</span>
+                    </div>
+                </div>
+
+                <div class="suno-playlist-card">
+                    <div class="suno-playlist-cover">
+                        <img src="https://th.bing.com/th/id/OIP.Eh3dnAjqa1k1GPHcW1KvggHaE8?w=262&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                        <button class="suno-playlist-play-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                    </div>
+                    <h3 class="suno-playlist-title">Workout Motivation</h3>
+                    <p class="suno-playlist-desc">35 tracks • High energy beats</p>
+                    <div class="suno-playlist-stats">
+                        <span><i class="fas fa-play-circle"></i> 1.5M</span>
+                        <span><i class="fas fa-heart"></i> 67K</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Tracks Section -->
+    <section id="trending" class="suno-trending-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">Trending Now</h2>
+            <p class="suno-section-subtitle">What everyone is listening to this week</p>
+            <div class="suno-tracks-list">
+                <div class="suno-track-item">
+                    <div class="suno-track-number">1</div>
+                    <div class="suno-track-album">
+                        <img src="https://th.bing.com/th/id/OIP.a6zycYukkuR9CIQwABzVYwHaHa?w=171&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                    </div>
+                    <div class="suno-track-details">
+                        <h4 class="suno-track-name">Where Do We Go</h4>
+                        <p class="suno-track-artist">Ayra Starr</p>
+                    </div>
+                    <div class="suno-track-meta">
+                        <span class="suno-track-duration">3:42</span>
+                        <span class="suno-track-plays">2.3M plays</span>
+                    </div>
+                    <div class="suno-track-actions">
+                        <button class="suno-track-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="suno-track-item">
+                    <div class="suno-track-number">2</div>
+                    <div class="suno-track-album">
+                        <img src="https://th.bing.com/th/id/OIP.XwLTpgRJadzIwHMU1F0TugHaDt?w=313&h=175&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                    </div>
+                    <div class="suno-track-details">
+                        <h4 class="suno-track-name">I Just Might</h4>
+                        <p class="suno-track-artist">Bruno Mars</p>
+                    </div>
+                    <div class="suno-track-meta">
+                        <span class="suno-track-duration">3:15</span>
+                        <span class="suno-track-plays">2.1M plays</span>
+                    </div>
+                    <div class="suno-track-actions">
+                        <button class="suno-track-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="suno-track-item">
+                    <div class="suno-track-number">3</div>
+                    <div class="suno-track-album">
+                        <img src="https://th.bing.com/th/id/OIP.rr6bqwrkO2gKWSLsAj0CvgHaEK?w=275&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                    </div>
+                    <div class="suno-track-details">
+                        <h4 class="suno-track-name">Choosin’ Texas</h4>
+                        <p class="suno-track-artist">Ella Langley</p>
+                    </div>
+                    <div class="suno-track-meta">
+                        <span class="suno-track-duration">4:08</span>
+                        <span class="suno-track-plays">1.9M plays</span>
+                    </div>
+                    <div class="suno-track-actions">
+                        <button class="suno-track-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="suno-track-item">
+                    <div class="suno-track-number">4</div>
+                    <div class="suno-track-album">
+                        <img src="data:image/webp;base64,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">
+                    </div>
+                        <div class="suno-track-details">
+                        <h4 class="suno-track-name">Aperture</h4>
+                        <p class="suno-track-artist">Harry Styles</p>
+                    </div>
+                    <div class="suno-track-meta">
+                        <span class="suno-track-duration">3:28</span>
+                        <span class="suno-track-plays">1.7M plays</span>
+                    </div>
+                    <div class="suno-track-actions">
+                        <button class="suno-track-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="suno-track-item">
+                    <div class="suno-track-number">5</div>
+                    <div class="suno-track-album">
+                        <img src="https://th.bing.com/th/id/OIP.q8TXkjEr-B1g-k9-imwskAHaEK?w=286&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                    </div>
+                    <div class="suno-track-details">
+                        <h4 class="suno-track-name">Stateside</h4>
+                        <p class="suno-track-artist">PinkPantheress ft. Zara Larsson</p>
+                    </div>
+                    <div class="suno-track-meta">
+                        <span class="suno-track-duration">3:55</span>
+                        <span class="suno-track-plays">1.5M plays</span>
+                    </div>
+                    <div class="suno-track-actions">
+                        <button class="suno-track-btn">
+                            <i class="fas fa-play"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-heart"></i>
+                        </button>
+                        <button class="suno-track-btn">
+                            <i class="fas fa-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="suno-features-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">Why Choose SUNO?</h2>
+            <p class="suno-section-subtitle">Experience music like never before with our revolutionary features</p>
+            <div class="suno-features-grid">
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Smart Pre-Download</h3>
+                    <p class="suno-feature-text">Our intelligent system continuously searches for internet connectivity and automatically downloads popular songs in the background, ensuring seamless playback even offline.</p>
+                    <ul class="suno-feature-list">
+                        <li>Automatic background detection</li>
+                        <li>Bulk downloading of trending songs</li>
+                        <li>Works with low connectivity</li>
+                    </ul>
+                </div>
+
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Mood-Based Recommendations</h3>
+                    <p class="suno-feature-text">Simply select your mood and SUNO creates personalized playlists scientifically curated to enhance your emotional state and create the perfect listening experience.</p>
+                    <ul class="suno-feature-list">
+                        <li>AI-powered mood detection</li>
+                        <li>37+ minute curated playlists</li>
+                        <li>Research-backed selections</li>
+                    </ul>
+                </div>
+
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Zero Lag Technology</h3>
+                    <p class="suno-feature-text">Experience ultra-fast music streaming with our optimized infrastructure, delivering crystal-clear audio without buffering or delays, regardless of your network conditions.</p>
+                    <ul class="suno-feature-list">
+                        <li>Advanced compression tech</li>
+                        <li>Adaptive bitrate streaming</li>
+                        <li>Global CDN coverage</li>
+                    </ul>
+                </div>
+
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Privacy First</h3>
+                    <p class="suno-feature-text">Your listening habits are encrypted and protected. SUNO never shares your personal data with third parties. Your music, your rules.</p>
+                    <ul class="suno-feature-list">
+                        <li>End-to-end encryption</li>
+                        <li>No data sharing policy</li>
+                        <li>Full privacy control</li>
+                    </ul>
+                </div>
+
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Global Music Library</h3>
+                    <p class="suno-feature-text">Access millions of tracks from artists around the world across all genres. From indie artists to international superstars, discover new music daily.</p>
+                    <ul class="suno-feature-list">
+                        <li>50M+ songs available</li>
+                        <li>All genres covered</li>
+                        <li>Updated daily</li>
+                    </ul>
+                </div>
+
+                <div class="suno-feature-card">
+                    <div class="suno-feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="suno-feature-title">Social Sharing</h3>
+                    <p class="suno-feature-text">Create playlists, share your favorite tracks with friends, and discover what others are listening to. Build a musical community around your taste.</p>
+                    <ul class="suno-feature-list">
+                        <li>Shareable playlists</li>
+                        <li>Collaborative listening</li>
+                        <li>Social integration</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Playlist Management Section -->
+    <section id="playlist" class="suno-my-playlists-section">
+        <div class="suno-container">
+            <div class="suno-playlists-header">
+                <h2 class="suno-section-title">My Playlists</h2>
+                <button class="suno-btn suno-btn-primary" id="createPlaylistBtn">
+                    <i class="fas fa-plus"></i> New Playlist
+                </button>
+            </div>
+            <div class="suno-my-playlists-grid" id="myPlaylistsGrid">
+                <div class="suno-my-playlist-card">
+                    <div class="suno-my-playlist-cover">
+                        <img src="https://th.bing.com/th/id/OIP.766DY26cY-NVGilcCza3zQHaE8?w=270&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+                    </div>
+                    <h3 class="suno-my-playlist-title">Favorites</h3>
+                    <p class="suno-my-playlist-count">12 songs</p>
+                    <button class="suno-my-playlist-btn">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+
+                <div class="suno-my-playlist-card">
+                    <div class="suno-my-playlist-cover">
+                        <img src="https://th.bing.com/th/id/OIP.h1xpvY1zQCF9viDd1rEDUQHaKs?w=115&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Workout">
+                    </div>
+                    <h3 class="suno-my-playlist-title">Workout Mix</h3>
+                    <p class="suno-my-playlist-count">28 songs</p>
+                    <button class="suno-my-playlist-btn">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+
+                <div class="suno-my-playlist-card">
+                    <div class="suno-my-playlist-cover">
+                        <img src="https://th.bing.com/th/id/OIP.E7sSvPYAEF2x2wGgK2BCRgHaHa?w=157&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Chill">
+                    </div>
+                    <h3 class="suno-my-playlist-title">Chill Vibes</h3>
+                    <p class="suno-my-playlist-count">35 songs</p>
+                    <button class="suno-my-playlist-btn">
+                        <i class="fas fa-trash-alt"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics & Impact Section -->
+    <section class="suno-stats-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">SUNO by the Numbers</h2>
+            <div class="suno-stats-grid">
+                <div class="suno-stat-card">
+                    <div class="suno-stat-number">50M+</div>
+                    <p class="suno-stat-label">Songs Available</p>
+                </div>
+                <div class="suno-stat-card">
+                    <div class="suno-stat-number">15M+</div>
+                    <p class="suno-stat-label">Active Users</p>
+                </div>
+                <div class="suno-stat-card">
+                    <div class="suno-stat-number">180+</div>
+                    <p class="suno-stat-label">Countries Reached</p>
+                </div>
+                <div class="suno-stat-card">
+                    <div class="suno-stat-number">2B+</div>
+                    <p class="suno-stat-label">Hours Streamed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="suno-about-section">
+        <div class="suno-container">
+            <h2 class="suno-section-title">About SUNO</h2>
+            <div class="suno-about-content">
+                <div class="suno-about-text">
+                    <h3 class="suno-about-subtitle">Redefining Music Streaming</h3>
+                    <p class="suno-about-paragraph">SUNO was born from a simple idea: everyone deserves access to great music, anytime and anywhere. Whether you're in a place with spotty internet connection or simply want to enjoy offline music without compromises, SUNO delivers a seamless experience.</p>
+                    <p class="suno-about-paragraph">Our innovative technology combines smart pre-downloading with mood-based recommendations, creating a personalized music journey tailored to your emotional state and listening preferences. With scientific research backing our curation approach, we ensure that every playlist enhances your moment.</p>
+                    <div class="suno-about-highlights">
+                        <div class="suno-highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Low-cost, high-quality streaming</span>
+                        </div>
+                        <div class="suno-highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Offline capability built-in</span>
+                        </div>
+                        <div class="suno-highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Mood-based recommendations</span>
+                        </div>
+                        <div class="suno-highlight-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Zero lag guaranteed</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="suno-about-visual">
+                    <div class="suno-about-card">
+                        <h4>Our Mission</h4>
+                        <p>To democratize music access globally, ensuring everyone can experience their favorite tracks without barriers or compromises.</p>
+                    </div>
+                    <div class="suno-about-card">
+                        <h4>Our Vision</h4>
+                        <p>A world where music is always available, perfectly matched to your mood, and completely under your control.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="suno-cta-section">
+        <div class="suno-container">
+            <div class="suno-cta-content">
+                <h2 class="suno-cta-title">Join Millions of Music Lovers</h2>
+                <p class="suno-cta-subtitle">Start your free trial today and discover the future of music streaming</p>
+                <div class="suno-cta-buttons">
+                    <button class="suno-btn suno-btn-primary suno-btn-large">
+                        <i class="fas fa-play"></i> Start Free Trial
+                    </button>
+                    <button class="suno-btn suno-btn-secondary suno-btn-large">
+                        <i class="fas fa-arrow-right"></i> View Plans
+                    </button>
+                </div>
+                <p class="suno-cta-note">No credit card required. Full access for 14 days.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="suno-footer">
+        <div class="suno-container">
+            <div class="suno-footer-content">
+                <div class="suno-footer-section">
+                    <h4 class="suno-footer-title">SUNO</h4>
+                    <p class="suno-footer-desc">By Himanshi Patel</p>
+                    <div class="suno-social-links">
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="suno-social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Product</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#discover">Discover</a></li>
+                        <li><a href="#playlist">Playlists</a></li>
+                        <li><a href="#">Premium</a></li>
+                    </ul>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Company</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+
+                <div class="suno-footer-section">
+                    <h5>Legal</h5>
+                    <ul class="suno-footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="suno-footer-bottom">
+                <p>&copy; 2026 SUNO Music. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification Toast -->
+    <div id="notificationToast" class="suno-toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
